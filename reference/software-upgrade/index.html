@@ -1,0 +1,3071 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A comprehensive guide to StratoWeave.">
+      
+      
+        <meta name="author" content="StratoWeave Project">
+      
+      
+        <link rel="canonical" href="https://stratoweave.guide/reference/software-upgrade/">
+      
+      
+        <link rel="prev" href="../notifications/">
+      
+      
+        <link rel="next" href="../device-platform/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.0.42">
+    
+    
+      
+        <title>Software upgrades - StratoWeave Guide</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.fba56155.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.dfe2e883.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetbrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Jetbrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#software-upgrades" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="StratoWeave Guide" class="md-header__button md-logo" aria-label="StratoWeave Guide" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            StratoWeave Guide
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Software upgrades
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun-moon" viewBox="0 0 24 24"><path d="M12 2v2M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715M16 12a4 4 0 0 0-4-4M19 5l-1.256 1.256M20 12h2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+        <a href="https://github.com/stratoweave/stratoweave" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      
+    </div>
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../introduction/" class="md-tabs__link">
+          
+  
+  Introduction
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../developer/" class="md-tabs__link">
+          
+  
+  Developer
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../operations/" class="md-tabs__link">
+          
+  
+  Operations
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../releases/" class="md-tabs__link">
+        
+  
+  Releases
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../roadmap/" class="md-tabs__link">
+        
+  
+  Roadmap
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="StratoWeave Guide" class="md-nav__button md-logo" aria-label="StratoWeave Guide" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+
+    </a>
+    StratoWeave Guide
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/stratoweave/stratoweave" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../introduction/" class="md-nav__link ">
+              
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-rocket" viewBox="0 0 24 24"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Introduction
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+  Introduction
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../developer/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Developer
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+  Developer
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../developer/acton/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Acton
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../developer/system-spec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  System specification
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../developer/transforms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Transforms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../developer/testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Testing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../developer/service-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Service discovery
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../operations/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operations
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+  Operations
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operations/run/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Running StratoWeave
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operations/users/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Users and logins
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operations/access/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Access control
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operations/devices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Device management
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operations/restconf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  RESTCONF
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../operations/http-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  HTTP inspection API
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Reference
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+  Reference
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yang-to-acton/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  YANG to Acton compilation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../snmp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  SNMP devices
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../subscriptions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Subscriptions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notifications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Event Notifications
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Software upgrades
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Software upgrades
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#parts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Parts
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Configuration
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#upgrade-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade steps
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Checks
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#state" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        State
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#adapter-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Adapter API
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ios-xe" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        IOS XE
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="IOS XE">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-an-install-does-to-the-device" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What an install does to the device
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Steps
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#call-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Call flow
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Call flow">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        check
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#prepare" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        prepare
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        install
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#commit" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        commit
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rollback" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        rollback
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cleanup" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        cleanup
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#an-install-rpc-over-netconf" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        An install RPC over NETCONF
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#an-install-command-over-the-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        An install command over the CLI
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#image-transfer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Image transfer
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#other-oses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Other OSes
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Testing
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../device-platform/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Device platform
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../releases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Releases
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Roadmap
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#parts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Parts
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Configuration
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#upgrade-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade steps
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Checks
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#state" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        State
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#adapter-api" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Adapter API
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ios-xe" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        IOS XE
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="IOS XE">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-an-install-does-to-the-device" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        What an install does to the device
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Steps
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#call-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Call flow
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Call flow">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        check
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#prepare" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        prepare
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        install
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#commit" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        commit
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rollback" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        rollback
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cleanup" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        cleanup
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#an-install-rpc-over-netconf" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        An install RPC over NETCONF
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#an-install-command-over-the-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        An install command over the CLI
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#image-transfer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Image transfer
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#other-oses" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Other OSes
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Testing
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  
+  <span class="md-ellipsis">
+    Documentation
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-path__item">
+        <a href="../" class="md-path__link">
+          
+  
+  <span class="md-ellipsis">
+    Reference
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+    <a href="https://github.com/stratoweave/stratoweave/edit/master/docs/reference/software-upgrade.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-pen" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z"/></svg>
+    </a>
+  
+  
+    
+      
+    
+    <a href="https://github.com/stratoweave/stratoweave/raw/master/docs/reference/software-upgrade.md" title="View source of this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-code-2" viewBox="0 0 24 24"><path d="M4 12.15V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3.35"/><path d="M14 2v5a1 1 0 0 0 1 1h5M5 16l-3 3 3 3M9 22l3-3-3-3"/></svg>
+    </a>
+  
+
+
+<h1 id="software-upgrades">Software upgrades<a class="headerlink" href="#software-upgrades" title="Permanent link">&para;</a></h1>
+<p>StratoWeave upgrades the software of each device on its own. You set the
+release a device should run, and the device's software manager moves the
+device to it. Which devices to upgrade, and when is decided by fleetmgr.</p>
+<p>A release is one name per device, for example <code>17.18.03a</code>. Platforms that
+version parts of their software separately are not supported yet.</p>
+<h2 id="parts">Parts<a class="headerlink" href="#parts" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Where</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SoftwareManager</code></td>
+<td><code>src/device.act</code></td>
+<td>One per device. Runs the upgrade steps in order and publishes their state.</td>
+</tr>
+<tr>
+<td><code>SoftwareAdapter</code></td>
+<td><code>src/device.act</code></td>
+<td>One per platform. Does the device work for each step.</td>
+</tr>
+<tr>
+<td><code>SoftwareType</code></td>
+<td><code>src/device.act</code></td>
+<td>The adapter of one OS, and its estimates.</td>
+</tr>
+<tr>
+<td><code>SysSpec.software_types</code></td>
+<td><code>src/app.act</code></td>
+<td>The app's software types by platform <code>os</code>. <code>software_types.SOFTWARE_TYPES</code> unless the app gives its own.</td>
+</tr>
+<tr>
+<td>Checks</td>
+<td>your application</td>
+<td>Decide if an upgrade may start, and if the new release may stay.</td>
+</tr>
+</tbody>
+</table>
+<p>Every <code>DeviceMgr</code> owns one <code>SoftwareManager</code>. The <code>os</code> of the device's
+<a href="../device-platform/">platform</a> picks its software type in the app's
+<code>software_types</code>, and the manager gets the adapter of that type. The device
+type does not count. Until the platform probe answers, the manager does
+nothing. An <code>os</code> without a software type gives <code>NoSoftwareAdapter</code>, so its
+upgrades fail with "no software type for the platform".</p>
+<p>The adapter changes only when the <code>os</code> changes. A read or a run under way
+ends with the adapter that it started with. When the platform goes, as when
+no probe applies after a reconnect, the device keeps its adapter.</p>
+<h2 id="configuration">Configuration<a class="headerlink" href="#configuration" title="Permanent link">&para;</a></h2>
+<p>Set under <code>stratoweave-rfs:device=&lt;name&gt;/software</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Leaf</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>target-release</code></td>
+<td>Release the device should run. Setting it makes the manager read the device, and upgrade it if no veto holds the install.</td>
+</tr>
+<tr>
+<td><code>image-path</code></td>
+<td>The image's path in the image folder (<code>software.image_dir</code>), e.g. <code>iosxe/17.18/c8000v-universalk9.17.18.03a.SPA.bin</code>. An adapter that sends the image reads this file. The last part of the path is the file name on the device; the folders are not made on the device.</td>
+</tr>
+<tr>
+<td><code>url-base</code></td>
+<td>Where the device fetches the image from, e.g. <code>http://192.0.2.10/images/</code>. The device fetches <code>url-base</code> followed by <code>image-path</code>. An adapter that sends the image does not use it.</td>
+</tr>
+<tr>
+<td><code>veto[holder]</code></td>
+<td>While any entry exists, no install starts. The manager still reads the device. An install already running goes on.</td>
+</tr>
+<tr>
+<td><code>upgrade-campaign</code></td>
+<td>Campaign whose intent this is. The manager answers each attempt at <code>target-release</code> in this campaign as an entry of <code>state/attempt</code>.</td>
+</tr>
+<tr>
+<td><code>attempt</code></td>
+<td>A number, 0 by default. A new value is a new attempt: the manager reads the device again, and runs a failed upgrade again. A run of another attempt that is under way finishes first.</td>
+</tr>
+<tr>
+<td><code>prepare-attempt</code></td>
+<td>A number, 0 by default. A new value prepares the target again under a veto with <code>allow-staging</code>, also after a prepare that is done or failed.</td>
+</tr>
+<tr>
+<td><code>allow-staging</code></td>
+<td>While a veto holds the install, prepare the target once for each <code>attempt</code> and <code>prepare-attempt</code>: copy its image to the device ahead of the window.</td>
+</tr>
+<tr>
+<td><code>install-protocol</code></td>
+<td><code>cli</code> or <code>netconf</code>: how the install operations (add, activate, commit, abort, remove) run on a device that has both a CLI adapter and a NETCONF module for them. Absent: over the CLI.</td>
+</tr>
+</tbody>
+</table>
+<p>The manager acts when <code>target-release</code>, <code>upgrade-campaign</code>, <code>attempt</code>,
+<code>prepare-attempt</code>, <code>allow-staging</code> or a veto changes, when the device gets
+its software adapter, and when the device connects. A new <code>image-path</code> or <code>url-base</code>
+alone does not make it act. A status that ends a read or a run (<code>up-to-date</code>, <code>succeeded</code>,
+<code>failed</code>, <code>rolled-back</code> or <code>not-started</code>) stands for its attempt. A
+reconnect, another config change, a new software adapter, or <code>target-release</code>
+removed and set again does not run the attempt again. To run a failed
+upgrade again, change <code>attempt</code>.</p>
+<h2 id="upgrade-steps">Upgrade steps<a class="headerlink" href="#upgrade-steps" title="Permanent link">&para;</a></h2>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>check ──&gt; already on target ──&gt; up-to-date
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  │
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  ├─&gt; a veto holds the install ──&gt; upgrade-needed ──&gt; with allow-staging: prepare once
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>  │
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  └─&gt; prepare ─&gt; pre-checks ─&gt; install ─&gt; post-checks ─&gt; commit ─&gt; cleanup ─&gt; succeeded
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>         │           │            │            │            │
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>         └───────────┴────────────┴─&gt; failed   └────────────┴─&gt; rollback ─&gt; rolled-back
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>check</td>
+<td>Read the running release. If it is the target, stop with <code>up-to-date</code>. If a veto holds the install, stop with <code>upgrade-needed</code>, and with <code>allow-staging</code> prepare the target once for each <code>attempt</code> and <code>prepare-attempt</code>. If the read fails, go on, but see the rules.</td>
+</tr>
+<tr>
+<td>prepare</td>
+<td>Copy the image to the device. No outage.</td>
+</tr>
+<tr>
+<td>pre-checks</td>
+<td>Ask every pre-check. A refusal, or no answer within 60 seconds, ends with <code>failed</code>. Nothing is activated.</td>
+</tr>
+<tr>
+<td>install</td>
+<td>Activate the new release. The device reboots. The step ends when the device runs the target.</td>
+</tr>
+<tr>
+<td>post-checks</td>
+<td>Ask every post-check. A refusal, or no answer in time, starts a rollback.</td>
+</tr>
+<tr>
+<td>commit</td>
+<td>Tell the device to keep the new release. Then read the release again and re-read the device config.</td>
+</tr>
+<tr>
+<td>cleanup</td>
+<td>Remove the software that the device does not run, which makes room for the next upgrade. A failed cleanup leaves the run <code>succeeded</code>, with the error in <code>reason</code>.</td>
+</tr>
+<tr>
+<td>rollback</td>
+<td>Go back to the release the device ran before.</td>
+</tr>
+</tbody>
+</table>
+<p>Rules:</p>
+<ul>
+<li>An error in install ends with <code>failed</code>, and so does an error in prepare
+  that is not a <code>TransientError</code>. A failed install does not roll back.</li>
+<li>A prepare that fails with a <code>TransientError</code>, such as on a device that is
+  not connected or a connection that drops, does not end the run. The run
+  waits, <code>in-progress</code> at the stage <code>prepare</code>, with its prepare <code>retrying</code>.
+  The manager tries the prepare again on the schedule of a prepare under a
+  veto that is <code>retrying</code>. It tries at once when the device connects or the
+  config changes, also when that happens while the try that fails runs. A
+  veto, a changed campaign, or a changed or removed target stops the
+  waiting run with <code>upgrade-needed</code>, as after the pre-checks.</li>
+<li>A failed commit starts a rollback. A failed rollback ends with <code>failed</code>.
+  It can leave the device on the release that the run installed,
+  uncommitted, and a read would take that for the target. So the attempt
+  that the configuration names then, when it is another attempt, does not
+  start: it answers <code>not-started</code>, and its <code>reason</code> names the attempt that
+  failed.</li>
+<li>If the device does not run the target after the commit, the run ends with
+  <code>failed</code>. This happens when the device went back on its own before the
+  commit arrived.</li>
+<li>Post-checks get 15 minutes. When the platform goes back on its own after a
+  set time (IOS XE does), the limit is cut so the commit is sent at least 2
+  minutes before that. With less than 2 minutes left, the manager rolls back
+  at once.</li>
+<li>A device runs one upgrade at a time. A change of intent during a run is
+  taken up when the run ends.</li>
+<li>Under a veto, a read that fails gives <code>unknown</code>, with the error in
+  <code>reason</code>. If the device was not connected, the manager reads it again when
+  it connects; after another error, after 5 seconds, then twice as long each
+  time, up to 5 minutes. Without a veto, a device that is not connected
+  gives <code>unknown</code> too, and is read again when it connects; another read
+  error goes on to the upgrade, which reports what fails.</li>
+<li>Right before the install, after the pre-checks, the manager looks at the
+  config again. A veto now holds the install, with <code>upgrade-needed</code> and the
+  holders in <code>reason</code>. A changed or removed target, or a changed campaign,
+  ends the run with <code>upgrade-needed</code> and says so in <code>reason</code>; a new target
+  or campaign is read then. A new attempt does not stop the run. The install
+  installs the release the run read the device for.</li>
+<li>Run state lives in memory. After a restart the state has no attempts, and
+  the stored config makes the manager read the device again.</li>
+</ul>
+<h2 id="checks">Checks<a class="headerlink" href="#checks" title="Permanent link">&para;</a></h2>
+<p>Applications add checks by name. Every check must pass.</p>
+<div class="language-acton highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">precheck</span><span class="p">(</span><span class="n">done</span><span class="p">:</span> <span class="n">action</span><span class="p">(</span><span class="nb">bool</span><span class="p">,</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="k">if</span> <span class="n">peer_is_up</span><span class="p">:</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>        <span class="n">done</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="s2">"peer up"</span><span class="p">)</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="k">else</span><span class="p">:</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>        <span class="n">done</span><span class="p">(</span><span class="kc">False</span><span class="p">,</span> <span class="s2">"redundant peer is down"</span><span class="p">)</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="n">swmgr</span> <span class="o">=</span> <span class="n">dev</span><span class="o">.</span><span class="n">get_swmgr</span><span class="p">()</span>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="n">swmgr</span><span class="o">.</span><span class="n">add_precheck</span><span class="p">(</span><span class="s2">"my-app"</span><span class="p">,</span> <span class="n">precheck</span><span class="p">)</span>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="n">swmgr</span><span class="o">.</span><span class="n">add_postcheck</span><span class="p">(</span><span class="s2">"my-app"</span><span class="p">,</span> <span class="n">postcheck</span><span class="p">)</span>
+</span></code></pre></div>
+<p>A check gets a <code>done</code> action and calls it once it has decided, so it can do
+other work first. The manager passes it no device data; the check reads the
+device itself. A check added during a run counts from the next run.
+<code>remove_precheck</code> and <code>remove_postcheck</code> take a check out, also during a run.
+An answer that arrives after its round has ended is ignored.</p>
+<p>The device-health checks in <code>fleetmgr/src/flotilla/rfs.act</code>, <code>bgp</code>,
+<code>interfaces</code> and <code>ospf</code>, are working examples.</p>
+<h2 id="state">State<a class="headerlink" href="#state" title="Permanent link">&para;</a></h2>
+<p>Published under <code>stratoweave-rfs:device=&lt;name&gt;/software/state</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Leaf</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>upgrade-campaign</code>, <code>target-release</code></td>
+<td>The campaign and the target of the attempts: those of the read or run that answered them, not the configuration of the moment</td>
+</tr>
+<tr>
+<td><code>attempt[number]</code></td>
+<td>One entry for each attempt that the manager has answered at that target in that campaign, with the leaves below. The first answer for another campaign or target starts the list over</td>
+</tr>
+<tr>
+<td><code>attempt/status</code></td>
+<td><code>unknown</code>, <code>up-to-date</code>, <code>upgrade-needed</code>, <code>in-progress</code>, <code>succeeded</code>, <code>failed</code>, <code>rolled-back</code> or <code>not-started</code></td>
+</tr>
+<tr>
+<td><code>attempt/stage</code></td>
+<td>The step the attempt's run is in, or the step it ended in</td>
+</tr>
+<tr>
+<td><code>attempt/reason</code></td>
+<td>Why the run failed or rolled back, why the release could not be read, or what held the install</td>
+</tr>
+<tr>
+<td><code>attempt/precheck</code>, <code>attempt/postcheck</code></td>
+<td><code>verdict</code> (<code>not-run</code>, <code>pass</code> or <code>fail</code>), <code>detail</code>, and <code>at</code>, the time of the verdict</td>
+</tr>
+<tr>
+<td><code>attempt/job[prepare]</code></td>
+<td>The attempt's last prepare: <code>state</code> (<code>running</code>, <code>done</code>, <code>retrying</code> or <code>failed</code>), <code>release</code>, <code>prepare-attempt</code>, which is the <code>prepare-attempt</code> that it ran for, <code>started</code>, <code>ended</code> and, when it failed, <code>message</code>. While it runs, <code>message</code> says what the device does, as the adapter reports it, and an adapter that transfers the image sets <code>progress</code> in percent of <code>image-size</code> and <code>message</code> with the bytes</td>
+</tr>
+<tr>
+<td><code>attempt/job[install]</code></td>
+<td>The install of the attempt's run, with the same leaves. While it runs, <code>message</code> says what the device does, for example <code>add: extract</code> or <code>waiting for the device to boot</code>. After the install, until the run commits or rolls back, it says when the commit window ends, for example <code>commit window ends 23:07 UTC</code></td>
+</tr>
+<tr>
+<td><code>veto[holder]</code></td>
+<td>The vetoes of the configuration, with their <code>reason</code>, so that a campaign sees the vetoes of other holders</td>
+</tr>
+</tbody>
+</table>
+<p>The release the device runs is <code>state/platform/version</code> (see
+<code>device-platform.md</code>). The manager reads the platform again when an install
+ends, also after a rollback.</p>
+<p>Every change goes into the device's operational data, so reads and oper
+subscriptions see it right away. A run of an attempt that a veto held
+removes its <code>reason</code> and sets both verdicts back to <code>not-run</code>. A new
+attempt is a new entry, and the entries of the earlier attempts stay.
+Removing <code>target-release</code> keeps the state. State is not saved; after a
+restart it has no attempts.</p>
+<p>A prepare under a veto runs once for each <code>attempt</code> and <code>prepare-attempt</code>,
+and again after a restart. Its result is only in the attempt's
+<code>job[prepare]</code>: a failed prepare leaves the status <code>upgrade-needed</code>. A
+prepare that fails with a <code>TransientError</code>, such as on a device that is not
+connected, is <code>retrying</code>: while <code>allow-staging</code> is on, the manager tries it
+again after 60 seconds, then twice as long each time, up to 5 minutes, and
+at once when the device connects or <code>allow-staging</code> is set. Any other failed
+prepare is not run again, also not when <code>allow-staging</code> goes off and on,
+until <code>prepare-attempt</code> changes. Turning <code>allow-staging</code> off does not stop a
+prepare that runs. When the veto goes, the run prepares again, since the IOS
+XE adapter copies the image every time, and fills the same job entry.</p>
+<h2 id="adapter-api">Adapter API<a class="headerlink" href="#adapter-api" title="Permanent link">&para;</a></h2>
+<p>A platform adapter is an actor that inherits <code>SoftwareAdapter</code> in <code>src/device.act</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>check(done)</code></td>
+<td>Read the running release.</td>
+</tr>
+<tr>
+<td><code>matches_release(running, target)</code></td>
+<td>Whether two names mean the same release. The default compares strings.</td>
+</tr>
+<tr>
+<td><code>prepare(done, release)</code></td>
+<td>Copy the image to the device.</td>
+</tr>
+<tr>
+<td><code>install(done, release)</code></td>
+<td>Activate the release. Call <code>done</code> only once the device runs it.</td>
+</tr>
+<tr>
+<td><code>commit(done)</code></td>
+<td>Keep the activated release.</td>
+</tr>
+<tr>
+<td><code>commit_window(done)</code></td>
+<td>Seconds left before the device goes back on its own, or <code>None</code>.</td>
+</tr>
+<tr>
+<td><code>rollback(done, previous)</code></td>
+<td>Go back to <code>previous</code>. Call <code>done</code> only once the device runs it.</td>
+</tr>
+<tr>
+<td><code>cleanup(done)</code></td>
+<td>Remove old images. The manager calls it after the commit, once the device runs the target.</td>
+</tr>
+<tr>
+<td><code>supports_mocking()</code></td>
+<td>Whether the adapter works with the device mock.</td>
+</tr>
+</tbody>
+</table>
+<p>A <code>SoftwareType</code> gives the adapter of an OS:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>adapter_type</code></td>
+<td>The factory that makes the adapter for a device.</td>
+</tr>
+<tr>
+<td><code>plan_estimate</code></td>
+<td>Seconds a whole upgrade takes, for planners.</td>
+</tr>
+<tr>
+<td><code>prepare_estimate</code></td>
+<td>Seconds the copy of the image takes, for planners.</td>
+</tr>
+</tbody>
+</table>
+<p>Planners read the estimates without an adapter. An app gives its software
+types by <code>os</code> in <code>software_types</code>, in its <code>device_types.act</code>, next to its
+platform probes. <code>software_types.SOFTWARE_TYPES</code> has the one of IOS XE, which
+the IOS XE adapter's <code>software_type(adapter_type)</code> gives. To use another
+adapter or other estimates for an OS, give a software type for that <code>os</code>:</p>
+<div class="language-acton highlight"><span class="filename">src/myapp/device_types.act</span><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">software_types</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">swdev</span><span class="o">.</span><span class="n">SoftwareType</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="n">platform_iosxe</span><span class="o">.</span><span class="n">OS</span><span class="p">:</span> <span class="n">swxe</span><span class="o">.</span><span class="n">software_type</span><span class="p">(</span><span class="n">my_adapter</span><span class="p">),</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="p">}</span>
+</span></code></pre></div>
+<p>An app whose <code>device_types.act</code> was written before <code>software_types</code> existed
+must add it: the build does not change the file.</p>
+<p>Jobs report through <code>done</code>. The error message becomes the run's <code>reason</code>, so
+it should name the operation and the device's cause, for example
+<code>add failed: install-verify-pkg-fail</code>.</p>
+<p>While prepare or install runs, the adapter can tell the device's
+<code>SoftwareManager</code> (<code>dev.get_swmgr()</code>) what the device does:
+<code>report_step(message)</code> sets the job's <code>message</code>, and
+<code>report_transfer(transferred, total)</code> its <code>progress</code> and the bytes.</p>
+<h2 id="ios-xe">IOS XE<a class="headerlink" href="#ios-xe" title="Permanent link">&para;</a></h2>
+<h3 id="what-an-install-does-to-the-device">What an install does to the device<a class="headerlink" href="#what-an-install-does-to-the-device" title="Permanent link">&para;</a></h3>
+<p>An install reloads the device once. Before that, prepare copies the image to
+bootflash and checks it, with no outage. When bootflash lacks the room, it
+first removes the software that the device does not run, as cleanup does
+after the commit. With the IOS XE CLI adapter, the install does not start
+while the running configuration has changes that <code>write memory</code> has not
+saved.</p>
+<p>How the device gets to the target depends on what it boots and runs:</p>
+<table>
+<thead>
+<tr>
+<th>The device</th>
+<th>The install</th>
+<th>Commit window</th>
+<th>The device then boots</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Boots <code>packages.conf</code> (install mode)</td>
+<td>Adds the image, and activates it with a 30 minute auto-abort timer</td>
+<td>Yes</td>
+<td><code>packages.conf</code></td>
+</tr>
+<tr>
+<td>Boots <code>packages.conf</code> and runs IOS XE 16, over the CLI</td>
+<td>Adds, activates and commits the image with one command</td>
+<td>No</td>
+<td><code>packages.conf</code></td>
+</tr>
+<tr>
+<td>Boots an image file (bundle mode)</td>
+<td>Sets the boot statements to <code>packages.conf</code> and then the running image, saves them, and adds, activates and commits the image with one command</td>
+<td>No</td>
+<td><code>packages.conf</code>, else the image it ran before</td>
+</tr>
+<tr>
+<td>Cannot add the image, as a C1111 with 17.15 cannot add 16.8.1</td>
+<td>Sets the boot statements to the image and then what the device boots now, saves them, and reloads</td>
+<td>No</td>
+<td>The image file, else what it booted before</td>
+</tr>
+</tbody>
+</table>
+<p>With a commit window, the adapter aborts the install when a post-check
+refuses or the commit fails. The device reloads to the release that it ran
+before, and the run ends <code>rolled-back</code>. A device that gets no commit within
+30 minutes goes back on its own. Without a commit window, nothing takes the
+device back. A post-check that refuses ends the run <code>failed</code>, with the
+device on the target. When the one command of a device in bundle mode fails
+for another reason, the adapter sets the boot statements back to the image
+that the device booted, and saves them.</p>
+<p>The first row runs over the IOS XE CLI adapter or over NETCONF, as
+<a href="#steps">Steps</a> says. The other rows run over the IOS XE CLI adapter, and
+fail without it.</p>
+<p>So a C1111 that goes from 17.15 down to 16.8.1 ends up in bundle mode. Its
+next install, as back to 17.15, puts it in install mode again. IOS XE 16
+cannot read the type 9 secrets that 17 saves, so after such a downgrade,
+users with those secrets cannot log in. The <code>secrets</code> pre-check of fleetmgr
+refuses that downgrade.</p>
+<h3 id="steps">Steps<a class="headerlink" href="#steps" title="Permanent link">&para;</a></h3>
+<p><code>IosXeSoftwareAdapter</code> in <code>src/adapters/software_iosxe.act</code> runs each step
+that reads over NETCONF when the device has the module for it, and over the
+IOS XE CLI adapter when the device has that as an extra adapter and lacks
+the module, as IOS XE 16.8 on a C1111 lacks NETCONF. The install operations
+change the device. They run over the IOS XE CLI adapter when the device has
+it, and over NETCONF when it has not. With <code>install-protocol</code> <code>netconf</code>,
+they run over NETCONF when the device has <code>Cisco-IOS-XE-install-rpc</code>. The
+versions, which the install operations change, are read the same way, and
+the image that the device refused to add is deleted the same way, over
+NETCONF with <code>Cisco-IOS-XE-rpc</code>. It plans from the adapters that are
+connected. Before it stages, after a reload, and before a commit, a rollback
+or a cleanup, it waits for the adapters that are not connected. It waits up
+to 10 minutes from the loss of the connection for an adapter that the device
+manager expects back, because it had a connection with its present address,
+credentials and SSH settings, and up to 2 minutes for another one. After a
+reload, NETCONF on IOS XE starts minutes after the CLI, about 3 minutes later
+on a real device, so the upgrade goes on over the adapters it started with.
+An adapter that never connects, like NETCONF on 16.8, holds up only the first
+step that waits. The wait ends as soon as every adapter is back, and the job
+says <code>waiting for &lt;adapters&gt; to connect</code> meanwhile. A commit waits no longer
+than until a minute before the device goes back on its own.</p>
+<p>Each step runs on one adapter. The NETCONF adapter is the device's own; the
+IOS XE CLI and SCP adapters are extra adapters of the device.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Adapter</th>
+<th>NETCONF</th>
+<th>CLI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>read the release</td>
+<td>NETCONF with <code>Cisco-IOS-XE-device-hardware-oper</code>, else IOS XE CLI</td>
+<td><code>get</code> of <code>software-version</code> in <code>Cisco-IOS-XE-device-hardware-oper</code></td>
+<td><code>show version</code></td>
+</tr>
+<tr>
+<td>read the versions</td>
+<td>IOS XE CLI, else NETCONF with <code>Cisco-IOS-XE-install-rpc</code>; see <code>install-protocol</code></td>
+<td><code>get</code> of <code>install-location-information</code> in <code>Cisco-IOS-XE-install-oper</code>: the state of each version, the abort timer and the boot mode</td>
+<td><code>show install summary</code></td>
+</tr>
+<tr>
+<td>read the records</td>
+<td>NETCONF, for its install RPCs</td>
+<td><code>get</code> of <code>install-oper</code> and <code>install-oper-hist</code> in <code>install-oper-data</code></td>
+<td>none: a command returns when it ends</td>
+</tr>
+<tr>
+<td>list bootflash</td>
+<td>NETCONF with <code>Cisco-IOS-XE-platform-software-oper</code>, else IOS XE CLI</td>
+<td><code>get</code> of <code>partitions</code> <code>bootflash:</code> in <code>Cisco-IOS-XE-platform-software-oper</code></td>
+<td><code>dir bootflash:</code></td>
+</tr>
+<tr>
+<td>check the image</td>
+<td>IOS XE CLI</td>
+<td>none</td>
+<td><code>dir bootflash:</code>, then <code>verify /sha512 bootflash:&lt;file&gt; &lt;digest&gt;</code>, <code>verify /md5 bootflash:&lt;file&gt; &lt;digest&gt;</code>, or <code>verify bootflash:&lt;file&gt;</code> for the signature</td>
+</tr>
+<tr>
+<td>read unsaved changes</td>
+<td>IOS XE CLI</td>
+<td>none</td>
+<td><code>show running-config</code> and <code>show startup-config</code>, each with <code>include</code> of the line that says when the configuration changed last</td>
+</tr>
+<tr>
+<td>save the configuration</td>
+<td>IOS XE CLI</td>
+<td>none</td>
+<td><code>write memory</code></td>
+</tr>
+<tr>
+<td>transfer the image</td>
+<td>SCP adapter, with <code>put</code> of <code>image-path</code> to <code>bootflash:&lt;file&gt;</code>, when the device has it; else NETCONF or IOS XE CLI, see <a href="#image-transfer">Image transfer</a></td>
+<td><code>xcopy</code> from <code>url-base</code> + <code>image-path</code>, or <code>copy</code> of <code>Cisco-IOS-XE-rpc</code></td>
+<td><code>copy &lt;url-base&gt;&lt;image-path&gt; bootflash:&lt;file&gt;</code>, answered Enter to its questions</td>
+</tr>
+<tr>
+<td>add</td>
+<td>IOS XE CLI, else NETCONF with <code>Cisco-IOS-XE-install-rpc</code>; see <code>install-protocol</code></td>
+<td><code>install</code> with <code>one-shot</code> false and <code>path</code> <code>bootflash:&lt;file&gt;</code></td>
+<td><code>install add file bootflash:&lt;file&gt;</code></td>
+</tr>
+<tr>
+<td>activate</td>
+<td>IOS XE CLI, else NETCONF with <code>Cisco-IOS-XE-install-rpc</code>; see <code>install-protocol</code></td>
+<td><code>activate</code> with the <code>version</code> that the add gave and <code>auto-abort-timer-val</code> 30</td>
+<td><code>install activate auto-abort-timer 30 prompt-level none</code></td>
+</tr>
+<tr>
+<td>one command</td>
+<td>IOS XE CLI</td>
+<td>none</td>
+<td><code>install add file bootflash:&lt;file&gt; activate commit prompt-level none</code></td>
+</tr>
+<tr>
+<td>commit</td>
+<td>IOS XE CLI, else NETCONF with <code>Cisco-IOS-XE-install-rpc</code>; see <code>install-protocol</code></td>
+<td><code>install-commit</code></td>
+<td><code>install commit</code></td>
+</tr>
+<tr>
+<td>roll back</td>
+<td>IOS XE CLI, else NETCONF with <code>Cisco-IOS-XE-install-rpc</code>; see <code>install-protocol</code></td>
+<td><code>abort</code></td>
+<td><code>install abort</code>, answered <code>y</code></td>
+</tr>
+<tr>
+<td>remove inactive</td>
+<td>IOS XE CLI, else NETCONF with <code>Cisco-IOS-XE-install-rpc</code>; see <code>install-protocol</code></td>
+<td><code>remove</code> with <code>inactive</code> true</td>
+<td><code>install remove inactive</code>, answered <code>y</code></td>
+</tr>
+<tr>
+<td>delete the image</td>
+<td>IOS XE CLI, else NETCONF with <code>Cisco-IOS-XE-rpc</code>; see <code>install-protocol</code></td>
+<td><code>delete</code> of <code>bootflash:&lt;file&gt;</code></td>
+<td><code>delete bootflash:&lt;file&gt;</code>, answered Enter to its questions</td>
+</tr>
+<tr>
+<td>set the boot statements</td>
+<td>IOS XE CLI</td>
+<td>none</td>
+<td><code>configure terminal</code>, <code>no boot system</code>, <code>boot system flash &lt;file&gt;</code> for each file in order, <code>end</code></td>
+</tr>
+<tr>
+<td>reload</td>
+<td>IOS XE CLI</td>
+<td>none</td>
+<td><code>reload</code>, answered <code>no</code> to saving the configuration and Enter to confirm</td>
+</tr>
+</tbody>
+</table>
+<p><code>&lt;file&gt;</code> is the last part of <code>image-path</code>. Each install RPC over NETCONF has a
+new <code>uuid</code>, as <code>swi-remove-17.15.04c-1796426524-940143</code>.</p>
+<ul>
+<li><code>activate</code> names the image by the version the device gave it during the
+  add, for example <code>17.18.03a.0.5540</code>.</li>
+<li>Without <code>install-commit</code> within 30 minutes of <code>activate</code>, the device goes
+  back to the old release on its own. 30 is the lowest value IOS XE accepts.</li>
+<li>Releases are compared part by part, so <code>17.18.03a</code> matches <code>17.18.3a</code>.</li>
+<li>Prepare keeps an image that is on bootflash and passes its check, and
+  transfers one that is missing or fails it. Install checks it again,
+  unless the image passed the same check and <code>dir bootflash:</code> shows the
+  index, size and date that it had then, as stat would: a file written
+  again, also deleted and copied anew, gets another index. A check of a
+  735 MB image takes about a minute on a C1111. The adapter keeps the
+  checks in memory: after a restart it checks again.</li>
+<li>While the install runs, the adapter reports its step: over NETCONF the
+  <code>txn-cmd</code> of the last transaction that the operation began, without
+  <code>install-txn-</code>, as <code>add: extract</code> or <code>activate: reload</code>; over the CLI
+  the last step line that the install command printed, as <code>Performing Add
+  on Active/Standby</code>, from a read of <code>install-progress</code>. During a reboot
+  the step is <code>waiting for the device to boot</code>. The check and the
+  transfer of the image are steps too.</li>
+<li>On a C1111 with 16.8.1, <code>install activate</code> with the auto-abort timer
+  waited until its SSH session closed, and from 17.9.5a <code>install abort</code>
+  back to 16.8.1 failed. So a device on IOS XE 16 installs with the one
+  command too.</li>
+<li>A C1111 with 17.15.04c or 17.15.06 cannot extract an image of 16.8.1, so
+  the adapter boots that image.</li>
+</ul>
+<h3 id="call-flow">Call flow<a class="headerlink" href="#call-flow" title="Permanent link">&para;</a></h3>
+<p>The manager runs the jobs in the order of <a href="#upgrade-steps">Upgrade steps</a>.
+Here is each job of the IOS XE adapter as the steps of the table above. Before
+prepare and install stage, and before commit, rollback and cleanup start, the
+job waits for the adapters that are not connected, as above.</p>
+<h4 id="check">check<a class="headerlink" href="#check" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Read the release.</li>
+<li>Read the versions. When the device runs that release activated and not
+   committed, check gives the committed release, so that a new run commits
+   the running one.</li>
+</ol>
+<h4 id="prepare">prepare<a class="headerlink" href="#prepare" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Read the versions.<ul>
+<li>The target is added: prepare is done. Activate needs no image file.
+  On a device that runs IOS XE 16, remove inactive once and go on at 2:
+  the one command adds the target again from the image file.</li>
+<li>Another release is added and not activated: remove inactive once, and
+  go on at 1. The device adds nothing next to it.</li>
+</ul>
+</li>
+<li>Without the IOS XE CLI adapter, and without <code>image-size</code> or a listing of
+   bootflash over NETCONF, the adapter cannot check the image. It transfers
+   the image, and prepare is done.</li>
+<li>List bootflash.<ul>
+<li>The image is there: check the image. When it passes, prepare is done.
+  When it fails, go on at 4.</li>
+<li>The image is not there, and bootflash has less than 2.2 times
+  <code>image-size</code> free: the image, and the packages that the add makes of
+  it. Remove inactive once. Then list bootflash again every 10 seconds,
+  up to 6 times, until the room is there: a C1111 frees the space of the
+  deleted files up to 30 seconds after the remove ends. Without the
+  room, prepare fails with <code>bootflash: has &lt;n&gt; bytes free, the image and
+  its packages need &lt;m&gt;</code>.</li>
+</ul>
+</li>
+<li>Transfer the image.</li>
+<li>Check the image. When it fails, prepare fails.</li>
+</ol>
+<p>The check is <code>verify</code> with the checksum of the intent, <code>sha512</code> before
+<code>md5</code>, as IOS XE has no <code>sha256</code>. Without a checksum, <code>verify</code> checks the
+signature that the image holds. Without the IOS XE CLI adapter, the size in
+the listing of bootflash must be <code>image-size</code>.</p>
+<h4 id="install">install<a class="headerlink" href="#install" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Run prepare, then go on at 2. When the adapter cannot check the image,
+   it trusts what prepare staged and transfers nothing.</li>
+<li>With the IOS XE CLI adapter, read unsaved changes. A change by a user
+   that <code>write memory</code> has not saved refuses the install: the reload would
+   lose it. A change that the device made itself as it booted names no
+   one. When the install runs over the CLI, save the configuration: with
+   <code>prompt-level none</code>, install refuses to run while the running and the
+   startup configuration differ.</li>
+<li>Find the boot mode. Over NETCONF, read the versions. Over the CLI, read
+   the release: <code>show version</code> names the image file that a device in bundle
+   mode booted.<ul>
+<li>Bundle mode: go on at 7. Without the IOS XE CLI adapter, install fails.</li>
+<li>Install mode with IOS XE 16, over the CLI: go on at 7.</li>
+</ul>
+</li>
+<li>Read the versions.<ul>
+<li>The device runs the target activated and not committed: install is
+  done, and the commit follows.</li>
+<li>It runs another release activated and not committed: roll that
+  release back, wait for the reload as in 9, and start again at 1. The
+  device adds nothing while one is.</li>
+<li>The target is added: go on at 6.</li>
+<li>Else list bootflash. With less than 1.2 times <code>image-size</code> free, for
+  the packages, remove inactive once and start again at 1: the remove
+  deleted the image too. When the room is still short then, install
+  fails with <code>add failed: bootflash: has &lt;n&gt; bytes free, the packages of
+  the image need &lt;m&gt;</code>. Else add.</li>
+</ul>
+</li>
+<li>Add. Then read the versions for the version that the add gave.<ul>
+<li>Over NETCONF, an add that fails with <code>install-verify-pkg-fail</code> or
+  <code>install-status-invalid-image-file</code>: delete the image, so that the
+  next run transfers it again, and fail.</li>
+<li>An add that fails with <code>install-pkg-extract-fail</code> over NETCONF, or
+  with <code>Install failed during package extraction</code> over the CLI: go on
+  at 8.</li>
+</ul>
+</li>
+<li>Activate. Over NETCONF, read the records until the activate fails or
+   ends, or until a read fails as the device reloads. Go on at 9.</li>
+<li>The one command. List bootflash for the room first, as in 4. In bundle
+   mode, set the boot statements to <code>bootflash:packages.conf</code> and then the
+   image that the device booted, and save the configuration. Then run the
+   one command, and go on at 9.<ul>
+<li>When it fails as the add in 5 does: go on at 8.</li>
+<li>When it fails otherwise in bundle mode: set the boot statements to the
+  image that the device booted, save the configuration, and fail.</li>
+</ul>
+</li>
+<li>Boot the image. Set the boot statements to <code>bootflash:&lt;file&gt;</code> and then
+   what the device boots now: <code>bootflash:packages.conf</code>, or the image that
+   it booted in bundle mode. Save the configuration, and reload.</li>
+<li>Read the release every 20 seconds, for up to 35 minutes, until it is the
+   target. Reads fail while the device reloads. Then wait for the adapters
+   that the device had before the reload.</li>
+</ol>
+<h4 id="commit">commit<a class="headerlink" href="#commit" title="Permanent link">&para;</a></h4>
+<p>After the one command or a boot of the image, commit does nothing. Else
+commit. The wait for adapters ends a minute before the abort timer. Over
+NETCONF, a commit with nothing to do, <code>install-op-marked-succ</code>, fails: the
+device has gone back on its own.</p>
+<h4 id="rollback">rollback<a class="headerlink" href="#rollback" title="Permanent link">&para;</a></h4>
+<p>After the one command or a boot of the image, rollback fails: nothing takes
+the device back. Else roll back. Then read the release every 20 seconds, for
+up to 35 minutes, until the device runs the release that it ran before.</p>
+<h4 id="cleanup">cleanup<a class="headerlink" href="#cleanup" title="Permanent link">&para;</a></h4>
+<p>After a boot of the image, cleanup does nothing: ROMMON boots
+<code>packages.conf</code> when the image fails. Else remove inactive.</p>
+<h4 id="an-install-rpc-over-netconf">An install RPC over NETCONF<a class="headerlink" href="#an-install-rpc-over-netconf" title="Permanent link">&para;</a></h4>
+<p>IOS XE runs one install operation at a time. Over NETCONF it replies <code>&lt;ok/&gt;</code>
+to an install RPC that arrives while another one runs, and then drops it: it
+writes no record. Each add, activate, commit, roll back and remove inactive
+over NETCONF goes:</p>
+<ol>
+<li>Read the records. While <code>install-oper</code> lists an operation of another
+   uuid with <code>op-done</code> <code>op-not-complete</code>, such as an <code>install remove
+   inactive</code> that waits at its question on the CLI, read them again every
+   10 seconds, for up to 30 minutes. The job says <code>waiting for install
+   operation &lt;uuid&gt; (&lt;op-status&gt;)</code>. After 30 minutes, it fails with <code>&lt;op&gt;
+   failed: another install operation runs: &lt;uuid&gt; (&lt;op-status&gt;)</code>, where
+   <code>&lt;op&gt;</code> is <code>add</code>, <code>activate</code>, <code>commit</code>, <code>abort</code> or <code>remove</code>.</li>
+<li>Send the RPC. The reply <code>&lt;ok/&gt;</code> says only that the device accepted it.</li>
+<li>Read the records every 10 seconds, for up to 30 minutes, until the
+   record with the uuid says that the operation ended. Each RPC writes one
+   record. Its transactions do not decide the end, because IOS XE 17.9.3a
+   sends an error in place of the transactions of a record in
+   <code>install-oper-hist</code>. A failed operation fails the step with the
+   <code>txn-sub-state</code> of the transaction that failed. Activate goes on as in
+   install step 6, and roll back reads only the release.</li>
+<li>When 6 reads find no record with the uuid, the job says <code>no record of
+   &lt;op&gt; on the device yet</code>. The RPC is not sent again: IOS XE 17.9.3a
+   writes no record of an activate while it runs, and runs a second
+   activate together with the first. If no read finds a record before the
+   wait in 3 ends, the step fails with <code>&lt;op&gt; failed: the device accepted it
+   and wrote no record of it</code>.</li>
+</ol>
+<h4 id="an-install-command-over-the-cli">An install command over the CLI<a class="headerlink" href="#an-install-command-over-the-cli" title="Permanent link">&para;</a></h4>
+<p>The IOS XE CLI adapter types the command in its SSH shell, and answers the
+questions as the table says. The command ends when the prompt follows, after
+up to an hour, or when the session ends as the device reloads. While it
+runs, the adapter reads its last step line every 10 seconds. When another
+install operation runs, the command fails at once with <code>FAILED: cannot start
+new install operation, some operation is already running</code>. When the SSH
+session ends while an add runs, the step fails, and the device goes on with
+the add. The next attempt reads the versions, finds the target added, and
+activates it.</p>
+<h3 id="image-transfer">Image transfer<a class="headerlink" href="#image-transfer" title="Permanent link">&para;</a></h3>
+<p>Prepare puts the image on <code>bootflash:</code> in one of four ways. The adapter
+takes the first that the device can do, from the adapters that are
+connected:</p>
+<table>
+<thead>
+<tr>
+<th>Transfer</th>
+<th>When</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SCP push</td>
+<td>The device has the SCP adapter as an extra adapter</td>
+<td>The <code>put</code> RPC of the SCP adapter sends <code>image-path</code> from the image folder. The device needs <code>ip scp server enable</code>, and no <code>url-base</code>.</td>
+</tr>
+<tr>
+<td><code>xcopy</code></td>
+<td>NETCONF has <code>Cisco-IOS-XE-xcopy-rpc</code> and <code>Cisco-IOS-XE-xcopy-events</code>, and the device has no <code>file-transfer/vrf</code></td>
+<td>The device fetches <code>url-base</code> + <code>image-path</code>.</td>
+</tr>
+<tr>
+<td><code>copy</code> over the CLI</td>
+<td>The device has the IOS XE CLI adapter, and has <code>file-transfer/vrf</code> or no <code>xcopy</code> with its status</td>
+<td>The device fetches <code>url-base</code> + <code>image-path</code> with <code>copy</code>.</td>
+</tr>
+<tr>
+<td><code>copy</code> RPC</td>
+<td>NETCONF has <code>Cisco-IOS-XE-rpc</code>, the device has no IOS XE CLI adapter, and has <code>file-transfer/vrf</code> or no <code>xcopy</code> with its status</td>
+<td>The device fetches <code>url-base</code> + <code>image-path</code> with the <code>copy</code> RPC.</td>
+</tr>
+</tbody>
+</table>
+<p>When the subscription to the status of the <code>xcopy</code> fails, or is not in
+place after 30 seconds, the adapter fetches with <code>copy</code> instead, as in the
+rows below <code>xcopy</code>. Without any of them, or without <code>url-base</code> when the
+device fetches its image, prepare fails. When an adapter is not connected,
+that failure is transient, and prepare runs again later.</p>
+<p>While a transfer runs, the adapter reports how far it is every 10 seconds,
+in percent of <code>image-size</code> and in bytes. The check of the image follows the
+transfer and replaces both.</p>
+<table>
+<thead>
+<tr>
+<th>Transfer</th>
+<th>Progress</th>
+<th>End</th>
+<th>Failure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SCP push</td>
+<td>The bytes <code>sent</code> in the <code>transfer</code> list of the SCP adapter, which it answers without a command to the device. When the SCP adapter does not answer, the size of the file on bootflash.</td>
+<td>The <code>put</code> returns when the device has written the file.</td>
+<td>The device answers the file only after all of it is sent, as <code>Write failed</code> for a file system that it does not have. Without <code>ip scp server enable</code> it answers <code>Administratively disabled.</code>. A lost connection is a transient error, retried later.</td>
+</tr>
+<tr>
+<td><code>xcopy</code></td>
+<td>The size of the file on bootflash, in the listing over NETCONF, else in <code>dir bootflash:</code> over the CLI. The size does not say that the <code>xcopy</code> is done: on a C8000V with 17.18.2 the listing shows the file at its full size before all of it is written.</td>
+<td><code>xcopy-success</code>, or the operation records, whichever comes first.</td>
+<td><code>xcopy-failed</code>, at once, with the reason of the device.</td>
+</tr>
+<tr>
+<td><code>copy</code> over the CLI</td>
+<td>The <code>!</code> marks that <code>copy</code> printed so far, 196608 bytes each over http (C1111 with 16.8.1 and 17.15.06), which the CLI adapter answers from the output of the running copy, without a command.</td>
+<td><code>copy</code> returns.</td>
+<td>The error line of <code>copy</code>, as <code>%Error opening http://10.0.0.9/a.bin (HTTP error: Connection failure)</code>. Over scp, a server that copy cannot reach gives <code>% Destination unreachable; gateway or host down</code>.</td>
+</tr>
+<tr>
+<td><code>copy</code> RPC</td>
+<td>None: the device answers no other RPC of the NETCONF session before the reply of the copy.</td>
+<td>The reply of the RPC. When NETCONF lists the files, the file must then be on bootflash and not empty.</td>
+<td>The error line of <code>copy</code>. Over scp, a server that copy cannot reach gives a reply of success and an empty file, so prepare fails on the empty file.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The SCP adapter gives a transfer 300 seconds plus 10 seconds per MB. The
+  adapter gives <code>xcopy</code> a <code>timeout</code> of 29 minutes, a minute less than it
+  waits, where <code>Cisco-IOS-XE-xcopy-rpc</code> has the leaf, from IOS XE 17.8.
+  The device then ends a transfer from a server that stops sending, with
+  <code>derr-oper-tout</code>. A <code>copy</code> over the CLI can run for an hour.</li>
+<li>Before it sends <code>xcopy</code>, the adapter subscribes to <code>xcopy-status</code> of
+  <code>Cisco-IOS-XE-xcopy-events</code>, which IOS XE sends on the
+  <code>yang-notif-native</code> stream when the copy starts, about every 9 seconds
+  while it runs, and when it ends. Only the notification has the reason
+  of a failure, as <code>download failed: derr-http-returned-error: Curl error -
+  22</code> for a file that the http server does not have: <code>install-oper-data</code>
+  says only <code>install-download-fail</code>, and IOS XE 17.9.5a records no <code>xcopy</code>
+  at all, so there only the notification says that the <code>xcopy</code> ended. The
+  percentage and the sizes in the notification are not used: on a C8000V
+  with 17.18.2 they stay 0 over http, and over scp the percentage is above
+  100.</li>
+<li><code>xcopy</code> takes a <code>vrf</code> but does not use it, and does not follow the
+  source interface of the configuration (C8000V with 17.18.2). So with
+  <code>file-transfer/vrf</code>, the device fetches with <code>copy</code>. <code>copy</code> goes out from
+  the source interface that the device configuration sets for the scheme
+  of <code>url-base</code>: <code>ip http client source-interface</code> for http and https,
+  <code>ip ssh source-interface</code> for scp, <code>ip ftp source-interface</code> for ftp. That
+  interface puts the copy in its VRF. The SCP adapter connects from
+  StratoWeave to the device, so it needs no VRF.</li>
+<li>An SCP push shows on bootflash as it goes, because IOS XE writes the file
+  as it arrives. The bytes <code>sent</code> of the SCP adapter count what the SSH
+  connection has taken, which the device may not have written yet.</li>
+</ul>
+<p>The YANG for these RPCs and oper nodes is a trimmed copy in
+<code>src/adapters/software_iosxe_yang.act</code>. The bindings are the derived modules
+<code>adapters.software_iosxe_rpc</code> and <code>adapters.software_iosxe_oper</code>: a build
+makes them from that YANG and writes their source to
+<code>out/derived/src/adapters/</code>.</p>
+<h2 id="other-oses">Other OSes<a class="headerlink" href="#other-oses" title="Permanent link">&para;</a></h2>
+<p>IOS XR, Junos, SR Linux, SR OS and ArcOS have a shell: a software adapter to
+build on, in <code>src/adapters/software_&lt;os&gt;.act</code>. Its <code>check</code> gives the release
+that the platform probe read, so the manager can say <code>up-to-date</code> or
+<code>upgrade-needed</code>. Its other jobs fail, and say that they are not
+implemented. Its estimates are those of IOS XE, 395 s and 130 s, as nothing
+is measured yet.</p>
+<p><code>software_types.SOFTWARE_TYPES</code> has none of them. To work on one, give its
+software type for its <code>os</code>:</p>
+<div class="language-acton highlight"><span class="filename">src/myapp/device_types.act</span><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">software_types</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">swdev</span><span class="o">.</span><span class="n">SoftwareType</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>    <span class="n">platform_iosxe</span><span class="o">.</span><span class="n">OS</span><span class="p">:</span> <span class="n">swxe</span><span class="o">.</span><span class="n">software_type</span><span class="p">(</span><span class="n">swxe</span><span class="o">.</span><span class="n">adapter</span><span class="p">),</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>    <span class="n">platform_iosxr</span><span class="o">.</span><span class="n">OS</span><span class="p">:</span> <span class="n">swxr</span><span class="o">.</span><span class="n">software_type</span><span class="p">(</span><span class="n">swxr</span><span class="o">.</span><span class="n">adapter</span><span class="p">),</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="p">}</span>
+</span></code></pre></div>
+<h2 id="testing">Testing<a class="headerlink" href="#testing" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Tests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>src/test_swmgr.act</code></td>
+<td>The manager, with the in-memory adapter from <code>src/adapters/software_mock.act</code></td>
+</tr>
+<tr>
+<td><code>src/adapters/test_software_iosxe.act</code></td>
+<td>The IOS XE adapter, against <code>IosXeSoftwareMock</code></td>
+</tr>
+<tr>
+<td><code>src/adapters/test_software_shells.act</code></td>
+<td>The shells of the other OSes</td>
+</tr>
+</tbody>
+</table>
+<p><code>IosXeSoftwareMock</code> in <code>src/adapters/software_iosxe_mock.act</code> runs behind the
+in-process NETCONF mock server. Like a real device, it answers an RPC before
+the work is done. It also serves one BGP neighbor, seven interfaces and two
+OSPF neighbors for checks to read. A mock device sets these leaves under
+<code>mock/software</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Leaf</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>upgrade-duration</code></td>
+<td>Seconds a whole upgrade takes. Absent or 0 ends each step at once.</td>
+</tr>
+<tr>
+<td><code>upgrade-duration-variance</code></td>
+<td>Percent by which each upgrade's duration can differ from <code>upgrade-duration</code>, either way. Each upgrade draws its duration evenly in that range when its <code>xcopy</code> starts. Default 20; 0 makes every upgrade exact.</td>
+</tr>
+<tr>
+<td><code>failure</code></td>
+<td>One device failure to reproduce, see below.</td>
+</tr>
+</tbody>
+</table>
+<p><code>mock/platform/version</code> is the release before the upgrade. Default <code>17.18.02</code>,
+which the mock reports as <code>17.18.2</code>, as a device does.</p>
+<p>The upgrade duration is split in the shares measured on a lab c8000v with a
+962 MB image: copy 130 s, add 20 s, activate 240 s and commit 5 s, 395 s in
+all. An abort takes 240 s.</p>
+<table>
+<thead>
+<tr>
+<th><code>failure</code></th>
+<th>What the device does</th>
+<th>Run ends</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>download-failed</code></td>
+<td>The copy fails after <code>xcopy</code> was accepted</td>
+<td><code>failed</code></td>
+</tr>
+<tr>
+<td><code>add-failed</code></td>
+<td>The add fails after <code>install</code> was accepted</td>
+<td><code>failed</code></td>
+</tr>
+<tr>
+<td><code>activate-refused</code></td>
+<td><code>activate</code> is rejected</td>
+<td><code>failed</code></td>
+</tr>
+<tr>
+<td><code>commit-failed</code></td>
+<td>The commit fails after <code>install-commit</code> was accepted</td>
+<td><code>rolled-back</code></td>
+</tr>
+<tr>
+<td><code>reverts</code></td>
+<td>The timer ran out before the commit</td>
+<td><code>failed</code></td>
+</tr>
+<tr>
+<td><code>bgp-down</code></td>
+<td>BGP is down from the start, so a BGP pre-check refuses</td>
+<td><code>failed</code></td>
+</tr>
+<tr>
+<td><code>bgp-lost</code></td>
+<td>BGP is down on the new release, so a BGP post-check refuses</td>
+<td><code>rolled-back</code></td>
+</tr>
+<tr>
+<td><code>interface-lost</code></td>
+<td>GigabitEthernet0/0/1 and Virtual-Access2 have their line protocol down on the new release, so an interface post-check refuses</td>
+<td><code>rolled-back</code></td>
+</tr>
+<tr>
+<td><code>ospf-lost</code></td>
+<td>The OSPF neighbor 10.255.0.3 is stuck in init on the new release, so an OSPF post-check refuses</td>
+<td><code>rolled-back</code></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../notifications/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Event Notifications">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Event Notifications
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../device-platform/" class="md-footer__link md-footer__link--next" aria-label="Next: Device platform">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Device platform
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 StratoWeave Project &copy; 2026 The Linux Foundation&trade;. All rights reserved.
+
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/stratoweave/stratoweave" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["announce.dismiss","content.action.edit","content.action.view","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.sections","navigation.tabs","navigation.tabs.sticky","navigation.top","navigation.tracking","search.highlight"],"search":"../../assets/javascripts/workers/search.e2d2d235.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.6e5f0216.min.js"></script>
+      
+    
+  </body>
+</html>
